@@ -1,0 +1,17 @@
+export const paths = {
+  piclejar: "/icons/picklejar.svg",
+  apple: "/icons/apple.svg",
+  softCurveOrange: "/icons/soft-curve-orange.svg",
+  softCurveBlue: "/icons/soft-curve-blue.svg",
+  roundedPeakOrange: "/icons/rounded-peak-orange.svg",
+  roundedPeakBlue: "/icons/rounded-peak-blue.svg",
+  discord: "/icons/discord.svg",
+  discordWithoutBorder: "/icons/discord-without-border.svg",
+  badgeBlue: "/icons/badge-blue.svg",
+  gamepad: "/icons/gamepad.svg",
+  lightBulb: "/icons/light-bulb.svg",
+  googlePlay: '/icons/google-play.svg',
+  phone: "/images/phone.png",
+  gameRightSide: "/images/game_1.png",
+  gameLeftSide: "/images/game_2.png",
+};

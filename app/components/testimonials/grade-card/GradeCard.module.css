@@ -1,0 +1,118 @@
+.gradeCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 40px;
+  width: 600px;
+  height: 432px;
+  border-radius: 40px;
+}
+
+.starGrid {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.fullName,
+.thought {
+  color: var(--color-white);
+  font-family: var(--font-gelica);
+  font-style: bold;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.fullName {
+  line-height: 120%;
+  font-size: 32px;
+}
+
+.thought {
+  line-height: 160%;
+  font-size: 24;
+}
+
+.gradeCard svg {
+  width: 39px;
+  height: 38px;
+}
+
+@media (max-width: 1366px) {
+  .gradeCard {
+    width: 420px;
+    height: 302px;
+    padding: 40px 24px;
+    border-radius: 28px;
+  }
+
+  .fullName {
+    font-size: 24px;
+    line-height: 120%;
+  }
+
+  .thought {
+    font-size: 18px;
+    line-height: 150%;
+  }
+
+  .starGrid {
+    gap: 10px;
+  }
+
+  .gradeCard svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .gradeCard {
+    width: 360px;
+    height: 254px;
+    padding: 32px 20px;
+    border-radius: 24px;
+    gap: 12px;
+  }
+
+  .fullName {
+    font-size: 22px;
+    line-height: 120%;
+  }
+
+  .thought {
+    font-size: 16px;
+    line-height: 140%;
+  }
+
+  .starGrid {
+    gap: 6px;
+  }
+
+  .gradeCard svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gradeCard {
+    position: static;
+    transform: none;
+    width: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 580px) {
+  .gradeCard {
+    padding: 80px 40px;
+    width: 100%;
+    height: 360px;
+  }
+
+  .gradeCard svg {
+    width: 32px;
+    height: 32px;
+  }
+}

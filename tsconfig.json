@@ -18,17 +18,21 @@
         "name": "next"
       }
     ],
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@icons/*": ["public/icons/*"],
+      "@fonts/*": ["public/fonts/*"],
+      "@components": ["app/components/index"],
+      "@components/*": ["app/components/*"],
+      "@ui": ["app/components/ui/index"],
+      "@ui/*": ["app/components/ui/*"],
+      "@lib": ["app/lib/index"],
+      "@lib/*": ["app/lib/*"],
+      "@constants": ["app/constants/index"],
+      "@constants/*": ["app/constants/*"]
     }
   },
-  "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts",
-    "**/*.mts"
-  ],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts", "**/*.mts"],
   "exclude": ["node_modules"]
 }

@@ -1,0 +1,156 @@
+.heroContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 970px;
+  width: 100%;
+  padding: 40px 25px;
+  overflow: hidden;
+}
+
+.heroSectionFooter {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 72px;
+  z-index: 1;
+}
+
+.footerLeftSide {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.leftSide {
+  display: flex;
+  flex-direction: column;
+}
+
+.store,
+.text {
+  color: var(--color-white);
+  font-family: Helvetica;
+}
+
+.text {
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0px;
+}
+
+.store {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.shapesWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shape {
+  position: absolute;
+}
+
+.shape:nth-child(1) {
+  width: 700px;
+  height: 800px;
+  bottom: -450px;
+  left: 30%;
+}
+
+.shape:nth-child(2) {
+  width: 120px;
+  top: 10%;
+  left: 5%;
+  transform: rotate(45deg);
+}
+
+.shape:nth-child(3) {
+  width: 250px;
+  top: 20%;
+  right: -5%;
+  transform: rotate(-110deg);
+}
+
+.shape:nth-child(4) {
+  width: 180px;
+  top: 10%;
+  left: 50%;
+  transform: rotate(180deg);
+}
+
+.shape:nth-child(5) {
+  width: 300px;
+  bottom: -150px;
+  left: 5%;
+  transform: rotate(110deg);
+}
+
+.shape:nth-child(6) {
+  width: 80px;
+  bottom: 30%;
+  right: 20%;
+  transform: rotate(280deg);
+}
+
+.shape:nth-child(7) {
+  width: 250px;
+  bottom: 70px;
+  top: 60%;
+  left: 10%;
+  transform: rotate(5deg);
+}
+
+.shape:nth-child(8) {
+  width: 220px;
+  bottom: 15%;
+  right: 2%;
+  transform: rotate(15deg);
+}
+
+@media (max-width: 1366px) {
+  .servicesBlock {
+    margin-top: 150px;
+  }
+  .shape:nth-child(1) {
+    width: 600px;
+    bottom: -500px;
+  }
+
+  .shape:nth-child(5) {
+    width: 200px;
+    bottom: -100px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .shape:nth-child(1) {
+    width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContainer {
+    padding: 20 15px;
+    height: 600px;
+  }
+  
+  .text, .store {
+    display: none;
+  }
+
+  .shapesWrapper {
+    display: none;
+  }
+}

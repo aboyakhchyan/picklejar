@@ -1,0 +1,130 @@
+.cardContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+  width: 31%;
+  aspect-ratio: 1/1;
+  border-radius: 40px;
+  background-color: var(--color-blue-dark);
+  color: var(--color-white);
+  z-index: 1;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.borderLight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    220px circle at var(--mouse-x, 50px) var(--mouse-y, 50px),
+    var(--color-orange-main, orange) 50%,
+    transparent 150%
+  );
+  border-radius: 40px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.innerContent {
+  position: absolute;
+  inset: 2px;
+  background-color: var(--color-blue-dark);
+  border-radius: 40px;
+  z-index: -1;
+}
+
+.cardContainer:hover .borderLight {
+  opacity: 1;
+}
+
+.imgWrapper,
+.cardContent {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.imgWrapper {
+  width: 60%;
+  max-width: 240px;
+  aspect-ratio: 1/1;
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cardContent {
+  font-family: var(--font-grotesk);
+  line-height: 120%;
+  font-size: clamp(20px, 2.5vw, 40px);
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-align: center;
+  width: 100%;
+  max-width: 350px;
+}
+
+@media (max-width: 1366px) {
+  .cardContainer {
+    border-radius: 30px;
+  }
+
+  .borderLight {
+    border-radius: 30px;
+  }
+
+  .innerContent {
+    border-radius: 30px;
+  }
+  .cardContent {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .servicesBlock {
+    width: 500px;
+  }
+
+  .cardContainer {
+    width: 47%;
+    border-radius: 24px;
+  }
+
+  .borderLight {
+    border-radius: 24px;
+  }
+
+  .innerContent {
+    border-radius: 24px;
+  }
+
+  .imgWrapper {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .cardContainer {
+    width: 80%;
+    aspect-ratio: 1/1;
+    padding: 40px 10px;
+    gap: 30px;
+  }
+  .imgWrapper {
+    width: 150px;
+    height: 150px;
+  }
+  .cardContent {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+}

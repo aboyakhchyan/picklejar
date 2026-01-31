@@ -1,0 +1,7 @@
+export * from './ui'
+export * from './shared'
+export * from './FAQ'
+export * from './join-us'
+export * from './hero'
+export * from './services'
+export * from './testimonials'

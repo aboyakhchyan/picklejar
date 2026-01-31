@@ -1,0 +1,165 @@
+.servicesContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: max-content;
+  width: 100%;
+  background-color: var(--color-blue-medium);
+  border-radius: 56px;
+  padding: 80px 25px;
+  overflow: hidden;
+}
+
+.servicesBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 200px;
+  gap: 80px;
+  width: 100%;
+}
+
+.servicesContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+}
+
+.servicesCardList {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btnContent {
+  font-weight: 600;
+  font-size: 24px;
+  font-family: var(--font-grotesk);
+  color: var(--color-blue-dark);
+}
+
+.shapesWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shape {
+  position: absolute;
+}
+
+.shape:nth-child(1) {
+  width: 700px;
+  height: 800px;
+  top: -350px;
+  left: 30%;
+}
+
+.shape:nth-child(2) {
+  width: 120px;
+  bottom: -30px;
+  left: 50%;
+  transform: rotate(45deg);
+}
+
+.shape:nth-child(3) {
+  width: 250px;
+  top: 40%;
+  left: 5%;
+  transform: rotate(40deg);
+}
+
+.shape:nth-child(4) {
+  width: 180px;
+  top: 10%;
+  right: 15%;
+  transform: rotate(180deg);
+}
+
+.shape:nth-child(5) {
+  width: 300px;
+  top: -45px;
+  left: 5%;
+  transform: rotate(110deg);
+}
+
+.shape:nth-child(6) {
+  width: 450px;
+  top: 45%;
+  right: 5%;
+  transform: rotate(-80deg);
+}
+
+@media (max-width: 1366px) {
+  .servicesBlock {
+    margin-top: 150px;
+  }
+  .shape:nth-child(1) {
+    width: 600px;
+    top: -300px;
+  }
+
+  .shape:nth-child(5) {
+    width: 200px;
+    top: -30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .servicesContainer {
+    padding: 60px 20px;
+    border-radius: 40px;
+  }
+
+  .servicesBlock {
+    margin-top: 100px;
+    gap: 60px;
+  }
+
+  .servicesCardList {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .shape:nth-child(1) {
+    width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .servicesContainer {
+    padding: 20px 15px;
+    border-radius: 32px;
+  }
+  .servicesBlock {
+    margin-top: 20px;
+    gap: 40px;
+  }
+  .servicesCardList {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .btnContent {
+    font-size: 20px;
+  }
+
+  .text,
+  .store {
+    display: none;
+  }
+
+  .shapesWrapper {
+    display: none;
+  }
+}

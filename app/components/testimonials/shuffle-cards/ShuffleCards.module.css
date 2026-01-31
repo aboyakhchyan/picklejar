@@ -1,0 +1,85 @@
+.shuffleCards {
+  position: relative;
+  width: 90%;
+  height: 950px;
+  margin: 0 auto;
+}
+
+.shuffleCards > div {
+  position: absolute;
+  will-change: transform, opacity;
+}
+
+.shuffleCards > div:nth-child(1) {
+  top: 80px;
+  left: 37px;
+  transform: rotate(-6.98deg);
+  z-index: 1;
+}
+
+.shuffleCards > div:nth-child(2) {
+  top: 50%;
+  left: 10%;
+  transform: rotate(-6.98deg);
+  z-index: 2;
+}
+
+.shuffleCards > div:nth-child(3) {
+  top: 15%;
+  left: calc(32%);
+  z-index: 3;
+}
+
+.shuffleCards > div:nth-child(4) {
+  top: 20px;
+  right: 1%;
+  transform: rotate(-2deg);
+  z-index: 2;
+}
+
+.shuffleCards > div:nth-child(5) {
+  top: 50%;
+  left: 50%;
+  transform: rotate(10deg);
+  z-index: 1;
+}
+
+@media (max-width: 1366px) {
+  .shuffleCards {
+    height: 700px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .shuffleCards {
+    width: 100%;
+    height: 650px;
+  }
+}
+
+@media (max-width: 768px) {
+  .shuffleCards {
+    position: unset;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    height: auto;
+  }
+
+  .shuffleCards > div {
+    position: unset;
+  }
+}
+
+@media (max-width: 580px) {
+  .shuffleCards {
+    flex-direction: column;
+  }
+
+  .shuffleCards > * {
+    position: static;
+  }
+}
